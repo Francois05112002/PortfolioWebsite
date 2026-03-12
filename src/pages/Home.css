@@ -1,0 +1,115 @@
+/* ── Hero ── */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  min-height: calc(100vh - 80px);
+  padding: 4rem 5vw;
+  background: linear-gradient(135deg, var(--white) 60%, var(--cream) 100%);
+}
+
+.hero-greeting {
+  font-size: 1.1rem;
+  color: var(--orange);
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero-name {
+  margin-bottom: 1.2rem;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-bio {
+  max-width: 480px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  color: var(--navy-light);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* ── Profile Photo ── */
+.hero-image {
+  flex-shrink: 0;
+}
+
+.profile-placeholder {
+  width: 340px;
+  height: 400px;
+  border-radius: 16px;
+  font-size: 1rem;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ── About Strip ── */
+.about-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 3rem 2rem;
+  background-color: var(--navy);
+}
+
+.strip-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.strip-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--orange);
+}
+
+.strip-label {
+  font-size: 0.9rem;
+  color: var(--peach);
+  letter-spacing: 0.5px;
+}
+
+.strip-divider {
+  width: 1px;
+  height: 50px;
+  background: var(--navy-light);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 3rem 1.5rem;
+    min-height: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .profile-placeholder {
+    width: 260px;
+    height: 300px;
+  }
+
+  .about-strip {
+    gap: 1.5rem;
+  }
+}
